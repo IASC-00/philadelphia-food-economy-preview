@@ -1,0 +1,138 @@
+[
+  {
+    "id": "region_jobs",
+    "label": "Food-economy jobs across Greater Philadelphia",
+    "value": 331000,
+    "display": "331,000",
+    "unit": "jobs",
+    "year": null,
+    "source_id": "s_el_goodeats",
+    "verified": true,
+    "note": "Across ~25,000 firms in the 11-county region.",
+    "chart": "kpi"
+  },
+  {
+    "id": "city_jobs",
+    "label": "Food-economy jobs in Philadelphia",
+    "value": 79000,
+    "display": "79,000",
+    "unit": "jobs",
+    "year": null,
+    "source_id": "s_el_goodeats",
+    "verified": true,
+    "note": "About a quarter of the region's total, across ~6,500 firms.",
+    "chart": "kpi"
+  },
+  {
+    "id": "city_food_spend",
+    "label": "City spending on food & food services",
+    "value": 25,
+    "display": "$25M+",
+    "unit": "/yr",
+    "year": null,
+    "source_id": "s_el_goodeats",
+    "verified": true,
+    "note": "Across City departments each year — a direct local-procurement lever.",
+    "chart": "kpi"
+  },
+  {
+    "id": "snap",
+    "label": "Philadelphians receiving SNAP",
+    "value": 472711,
+    "display": "472,711",
+    "unit": "people",
+    "year": 2025,
+    "source_id": "s_snap",
+    "verified": true,
+    "note": "Roughly 30% of the city relies on SNAP for food.",
+    "chart": "kpi"
+  },
+  {
+    "id": "food_insecurity",
+    "label": "Food insecurity rate",
+    "value": 17.6,
+    "display": "17.6%",
+    "unit": "",
+    "year": 2023,
+    "source_id": "s_mtmg",
+    "verified": true,
+    "note": "Second-highest in Pennsylvania (2023 Map the Meal Gap data).",
+    "chart": "kpi"
+  },
+  {
+    "id": "child_food_insecurity",
+    "label": "Child food insecurity",
+    "value": 30.5,
+    "display": "30.5%",
+    "unit": "",
+    "year": 2023,
+    "source_id": "s_axios_child",
+    "verified": true,
+    "note": "About 103,400 children in the city (2023).",
+    "chart": "kpi"
+  },
+  {
+    "id": "urban_ag",
+    "label": "Active urban-agriculture sites",
+    "value": 450,
+    "display": "~450",
+    "unit": "sites",
+    "year": 2023,
+    "source_id": "s_uap",
+    "verified": true,
+    "note": "About 130 acres citywide (2023 Urban Agriculture Plan).",
+    "chart": "kpi"
+  },
+  {
+    "id": "new_establishments",
+    "label": "New food establishments opening yearly",
+    "value": 1000,
+    "display": "1,000+",
+    "unit": "/yr",
+    "year": null,
+    "source_id": "s_el_goodeats",
+    "verified": true,
+    "note": "A steady pipeline of new food businesses in the city.",
+    "chart": "kpi"
+  },
+  {
+    "id": "philabundance",
+    "label": "People served weekly by Philabundance",
+    "value": 90000,
+    "display": "90,000",
+    "unit": "/week",
+    "year": 2025,
+    "source_id": "s_philabundance",
+    "verified": true,
+    "note": "Through a regional network of partner agencies.",
+    "chart": "kpi"
+  },
+  {
+    "id": "sector_jobs",
+    "label": "Where the city's food jobs are",
+    "value": 100,
+    "unit": "%",
+    "year": null,
+    "source_id": "s_el_goodeats",
+    "verified": true,
+    "note": "Share of Philadelphia food-economy employment by sector.",
+    "chart": "bar",
+    "parts": [
+      { "label": "Hospitality", "value": 68 },
+      { "label": "Retail", "value": 21 },
+      { "label": "Distribution & other", "value": 11 }
+    ]
+  },
+  {
+    "id": "institutional_spend",
+    "label": "Institutional food purchasing (estimate)",
+    "value": 5.3,
+    "display": "$5.3B",
+    "unit": "",
+    "year": null,
+    "source_id": "s_deck_anchor",
+    "verified": false,
+    "note": "Cited in the partnership's analysis; an independent public source is still being confirmed.",
+    "chart": "kpi"
+  }
+]

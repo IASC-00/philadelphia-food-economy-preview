@@ -1,0 +1,51 @@
+[
+  {
+    "id": "s_el_goodeats",
+    "name": "Good Eats: The Greater Philadelphia Food Economy",
+    "publisher": "Economy League of Greater Philadelphia",
+    "url": "https://www.economyleague.org/resources/good-eats-greater-philadelphia-food-economy-and-good-foods-potential-drive-growth-0",
+    "year": null
+  },
+  {
+    "id": "s_mtmg",
+    "name": "Map the Meal Gap (2023 data)",
+    "publisher": "Feeding America / Philabundance",
+    "url": "https://www.philabundance.org/map-the-meal-gap/",
+    "year": 2025
+  },
+  {
+    "id": "s_axios_child",
+    "name": "Childhood hunger rates worsen in Philadelphia",
+    "publisher": "Axios Philadelphia",
+    "url": "https://www.axios.com/local/philadelphia/2025/05/23/childhood-hunger-philadelphia-snap-cuts",
+    "year": 2025
+  },
+  {
+    "id": "s_snap",
+    "name": "SNAP benefit freeze — 472,711 people in Philadelphia",
+    "publisher": "The Conversation",
+    "url": "https://theconversation.com/snap-benefit-freeze-will-leave-millions-nationwide-struggling-to-pay-for-food-including-472-711-people-in-philadelphia-268337",
+    "year": 2025
+  },
+  {
+    "id": "s_uap",
+    "name": "Growing from the Root: Philadelphia Urban Agriculture Plan",
+    "publisher": "City of Philadelphia Parks & Recreation",
+    "url": "https://www.phila.gov/documents/philadelphias-urban-agriculture-plan/",
+    "year": 2023
+  },
+  {
+    "id": "s_philabundance",
+    "name": "Philabundance — hunger relief network",
+    "publisher": "Philabundance",
+    "url": "https://www.philabundance.org/map-the-meal-gap/",
+    "year": 2025
+  },
+  {
+    "id": "s_deck_anchor",
+    "name": "Partnership food-systems analysis (institutional procurement)",
+    "publisher": "Internal partnership working document",
+    "url": "",
+    "year": null
+  }
+]
